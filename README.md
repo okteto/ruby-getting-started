@@ -1,5 +1,9 @@
 # Getting Started with Okteto and Ruby
 
-This example shows how to use Okteto to develop a Ruby Sample App directly in Kubernetes. The Ruby Sample App is deployed using Kubernetes manifests.
+This sample shows how to build, deploy, test, and develop a Ruby application on Kubernetes with [Okteto](https://www.okteto.com). The application is a hello world service: its page shows a message, the Ruby version, and the pod that serves it.
 
-This is the application used for the [Getting Started on Okteto with Ruby Apps in Kubernetes](https://www.okteto.com/docs/samples/ruby/) tutorial.
+![The page of the sample: the Okteto logo, the message, the Ruby version, and the name of the pod](images/hello-world.png)
+
+Okteto builds its application and development images from the `Dockerfile`, deploys it with `kubectl`, runs its unit tests in the cluster, and replaces it with a Development Container that has hot reload and a debugger.
+
+Follow the [Okteto with Ruby](https://www.okteto.com/docs/development/containers/ruby/) guide.
