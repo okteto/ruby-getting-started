@@ -6,4 +6,4 @@ This sample shows how to build, deploy, test, and develop a Ruby application on 
 
 Okteto builds its application and development images from the `Dockerfile`, deploys it with `kubectl`, runs its unit tests in the cluster, and replaces it with a Development Container that has hot reload and a debugger.
 
-Follow the [Okteto with Ruby](https://www.okteto.com/docs/development/containers/ruby/) guide.
+Follow the [Okteto with Ruby](https://www.okteto.com/docs/application-environments/develop/ruby/) guide.
