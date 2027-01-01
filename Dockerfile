@@ -1,10 +1,10 @@
-FROM ruby:4.0.10-trixie AS dev
+FROM ruby:4.1.0-trixie AS dev
 
 # The cache mount keeps Bundler's download cache in the Okteto Build
 # Service, which reuses it between builds. The tests of the Okteto
 # Manifest use the same cache
 RUN --mount=type=cache,target=/usr/local/bundle/cache \
-    gem install debug -v 1.11.1
+    gem install debug -v 1.13.3
 
 ENV APP_ENV=development
 WORKDIR /opt/app
@@ -13,7 +13,7 @@ RUN --mount=type=cache,target=/usr/local/bundle/cache \
     BUNDLE_FROZEN=true bundle install
 COPY . .
 
-FROM ruby:4.0.10-slim-trixie AS prod
+FROM ruby:4.1.0-slim-trixie AS prod
 
 ENV APP_ENV=production
 WORKDIR /opt/app
